@@ -638,8 +638,8 @@ Signal an error if the id cannot be determined."
 (defun ghub--encode-url (host resource &optional query)
   (url-generic-parse-url
    (concat (if (member host ghub-insecure-hosts) "http://" "https://")
-           ;; Needed for some Github Enterprise instances.
            (cond
+             ;; Needed for some Github Enterprise instances.
              ((and (equal resource "/graphql")
                    (string-suffix-p "/v3" host))
               (substring host 0 -3))
