@@ -1,4 +1,8 @@
 # -*- mode: org -*-
+* v5.4.1    2027-01-01
+
+- ~gsexp~ now support aliases for scalar fields.  24f3a08
+
 * v5.4.0    2026-11-01
 
 - ~ghub-query~'s ~noerror~ argument can now be a function, which can
